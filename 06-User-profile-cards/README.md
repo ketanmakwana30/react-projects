@@ -1,3 +1,3 @@
 ## User Profile Cards
 
-![profiles](../Screenshots/06-profile-cards.png)
+![profiles](../Screenshots/06-user-card.png)
